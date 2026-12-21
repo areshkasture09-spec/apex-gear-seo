@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="ForgedLine 18-Inch Alloy Wheel Set — Wheels &amp; Lighting">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#2a2722"/>
+      <stop offset="65%" stop-color="#171614"/>
+      <stop offset="100%" stop-color="#0e0e0c"/>
+    </radialGradient>
+    <radialGradient id="amberRim" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#d49230" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d49230" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1d1a"/>
+      <stop offset="100%" stop-color="#0c0c0a"/>
+    </linearGradient>
+    <radialGradient id="bronzeLip" cx="42%" cy="36%" r="60%">
+      <stop offset="0%" stop-color="#c99c61"/>
+      <stop offset="55%" stop-color="#7c5b30"/>
+      <stop offset="100%" stop-color="#3c2b14"/>
+    </radialGradient>
+    <linearGradient id="spoke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ba8f56"/>
+      <stop offset="50%" stop-color="#78562b"/>
+      <stop offset="100%" stop-color="#422e15"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#amberRim)"/>
+  <rect y="365" width="800" height="135" fill="url(#floor)"/>
+  <line x1="0" y1="365" x2="800" y2="365" stroke="#473e33" stroke-width="1" opacity="0.6"/>
+
+  <!-- Floor Contact Shadow -->
+  <ellipse cx="400" cy="396" rx="168" ry="22" fill="#000" opacity="0.8" filter="url(#shadow)"/>
+
+  <!-- 18x8J Flow-Formed Matte Bronze Wheel -->
+  <g transform="translate(400,226)">
+    <!-- Deep Outer Barrel -->
+    <circle r="168" fill="#181614" stroke="url(#bronzeLip)" stroke-width="14"/>
+    <circle r="154" fill="#11110f" stroke="#5c4424" stroke-width="2"/>
+
+    <!-- 5 Twin-Split Concave Spokes -->
+    <g fill="url(#spoke)" stroke="#d9b279" stroke-width="0.8">
+      <g transform="rotate(0)">
+        <polygon points="-24,-154 -8,-154 -4,-38 -16,-38"/>
+        <polygon points="8,-154 24,-154 16,-38 4,-38"/>
+      </g>
+      <g transform="rotate(72)">
+        <polygon points="-24,-154 -8,-154 -4,-38 -16,-38"/>
+        <polygon points="8,-154 24,-154 16,-38 4,-38"/>
+      </g>
+      <g transform="rotate(144)">
+        <polygon points="-24,-154 -8,-154 -4,-38 -16,-38"/>
+        <polygon points="8,-154 24,-154 16,-38 4,-38"/>
+      </g>
+      <g transform="rotate(216)">
+        <polygon points="-24,-154 -8,-154 -4,-38 -16,-38"/>
+        <polygon points="8,-154 24,-154 16,-38 4,-38"/>
+      </g>
+      <g transform="rotate(288)">
+        <polygon points="-24,-154 -8,-154 -4,-38 -16,-38"/>
+        <polygon points="8,-154 24,-154 16,-38 4,-38"/>
+      </g>
+    </g>
+
+    <!-- Inner Hub Bowl -->
+    <circle r="52" fill="url(#bronzeLip)" stroke="#e0bd88" stroke-width="1.2"/>
+    <!-- 5-Lug PCD Holes -->
+    <circle cx="0" cy="-35" r="7.5" fill="#131210" stroke="#42321b" stroke-width="1.5"/>
+    <circle cx="33.3" cy="-10.8" r="7.5" fill="#131210" stroke="#42321b" stroke-width="1.5"/>
+    <circle cx="20.6" cy="28.3" r="7.5" fill="#131210" stroke="#42321b" stroke-width="1.5"/>
+    <circle cx="-20.6" cy="28.3" r="7.5" fill="#131210" stroke="#42321b" stroke-width="1.5"/>
+    <circle cx="-33.3" cy="-10.8" r="7.5" fill="#131210" stroke="#42321b" stroke-width="1.5"/>
+
+    <!-- Machined Center Cap -->
+    <circle r="21" fill="#1c1b18" stroke="#f59e0b" stroke-width="2"/>
+    <circle r="12" fill="none" stroke="#a6814e" stroke-width="1"/>
+  </g>
+
+  <text x="56" y="446" fill="#d8c3ad" font-family="monospace" font-size="13" letter-spacing="2" opacity="0.72">18×8J FLOW-FORMED · MATTE BRONZE</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="TyreGuard Wireless TPMS Sensor Kit — Wheels &amp; Lighting">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#272622"/>
+      <stop offset="65%" stop-color="#161613"/>
+      <stop offset="100%" stop-color="#0d0d0b"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="36%" r="36%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1d1a"/>
+      <stop offset="100%" stop-color="#0c0c0a"/>
+    </linearGradient>
+    <linearGradient id="housing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c3a35"/>
+      <stop offset="50%" stop-color="#22211e"/>
+      <stop offset="100%" stop-color="#131311"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#amberGlow)"/>
+  <rect y="338" width="800" height="162" fill="url(#floor)"/>
+  <line x1="0" y1="338" x2="800" y2="338" stroke="#423b31" stroke-width="1" opacity="0.6"/>
+
+  <!-- Shadows -->
+  <ellipse cx="400" cy="364" rx="220" ry="22" fill="#000" opacity="0.72" filter="url(#shadow)"/>
+
+  <!-- Solar-Charged TPMS Dash Receiver -->
+  <g transform="translate(245,98)">
+    <!-- Solar Top Strip -->
+    <polygon points="30,0 280,0 302,24 8,24" fill="#1f2329" stroke="#5c554a" stroke-width="1.2"/>
+    <g stroke="#394452" stroke-width="1">
+      <line x1="78" y1="2" x2="72" y2="22"/>
+      <line x1="128" y1="2" x2="128" y2="22"/>
+      <line x1="182" y1="2" x2="182" y2="22"/>
+      <line x1="234" y1="2" x2="240" y2="22"/>
+    </g>
+    <!-- Body -->
+    <rect x="4" y="24" width="302" height="158" rx="14" fill="url(#housing)" stroke="#625849" stroke-width="2"/>
+    <!-- Recessed LCD Screen -->
+    <rect x="22" y="42" width="266" height="122" rx="8" fill="#0d0d0b" stroke="#3c3730" stroke-width="1.5"/>
+
+    <!-- Minimal Car Chassis Outline -->
+    <rect x="134" y="64" width="42" height="78" rx="12" fill="none" stroke="#4f4940" stroke-width="2"/>
+
+    <!-- 4 Corner Live Tyre Readouts -->
+    <text x="42" y="84" fill="#ffc174" font-family="monospace" font-size="22" font-weight="bold">33</text>
+    <text x="42" y="99" fill="#d8c3ad" font-family="monospace" font-size="10">PSI · 32°C</text>
+
+    <text x="268" y="84" text-anchor="end" fill="#ffc174" font-family="monospace" font-size="22" font-weight="bold">33</text>
+    <text x="268" y="99" text-anchor="end" fill="#d8c3ad" font-family="monospace" font-size="10">PSI · 31°C</text>
+
+    <text x="42" y="136" fill="#ffc174" font-family="monospace" font-size="22" font-weight="bold">32</text>
+    <text x="42" y="151" fill="#d8c3ad" font-family="monospace" font-size="10">PSI · 30°C</text>
+
+    <text x="268" y="136" text-anchor="end" fill="#ffc174" font-family="monospace" font-size="22" font-weight="bold">32</text>
+    <text x="268" y="151" text-anchor="end" fill="#d8c3ad" font-family="monospace" font-size="10">PSI · 30°C</text>
+  </g>
+
+  <!-- 4 IP67 External Valve Sensors -->
+  <g transform="translate(226,310)">
+    <g transform="translate(0,0)">
+      <ellipse cx="28" cy="18" rx="26" ry="18" fill="#2c2b27" stroke="#7c7364" stroke-width="1.5"/>
+      <ellipse cx="28" cy="14" rx="14" ry="8" fill="#181715" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="28" y="54" text-anchor="middle" fill="#d8c3ad" font-family="monospace" font-size="10">FL</text>
+    </g>
+    <g transform="translate(96,0)">
+      <ellipse cx="28" cy="18" rx="26" ry="18" fill="#2c2b27" stroke="#7c7364" stroke-width="1.5"/>
+      <ellipse cx="28" cy="14" rx="14" ry="8" fill="#181715" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="28" y="54" text-anchor="middle" fill="#d8c3ad" font-family="monospace" font-size="10">FR</text>
+    </g>
+    <g transform="translate(192,0)">
+      <ellipse cx="28" cy="18" rx="26" ry="18" fill="#2c2b27" stroke="#7c7364" stroke-width="1.5"/>
+      <ellipse cx="28" cy="14" rx="14" ry="8" fill="#181715" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="28" y="54" text-anchor="middle" fill="#d8c3ad" font-family="monospace" font-size="10">RL</text>
+    </g>
+    <g transform="translate(288,0)">
+      <ellipse cx="28" cy="18" rx="26" ry="18" fill="#2c2b27" stroke="#7c7364" stroke-width="1.5"/>
+      <ellipse cx="28" cy="14" rx="14" ry="8" fill="#181715" stroke="#f59e0b" stroke-width="1.5"/>
+      <text x="28" y="54" text-anchor="middle" fill="#d8c3ad" font-family="monospace" font-size="10">RR</text>
+    </g>
+  </g>
+
+  <text x="56" y="446" fill="#d8c3ad" font-family="monospace" font-size="13" letter-spacing="2" opacity="0.72">SOLAR TPMS · 4× IP67 SENSORS</text>
+</svg>

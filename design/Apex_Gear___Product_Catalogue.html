@@ -1,0 +1,963 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Gear — Precision Automotive Gear &amp; Accessories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="93eb132cb87ea57a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'light-primary': '#855300',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F59E0B',
+        'light-on-primary-container': '#2A1700',
+        'light-secondary': '#7D5725',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFCB8F',
+        'light-on-secondary-container': '#472A00',
+        'light-tertiary': '#00658B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1ABDFF',
+        'light-on-tertiary-container': '#001E2D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F1EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F5DFC8',
+        'light-on-surface-variant': '#534434',
+        'light-outline': '#867461',
+        'light-outline-variant': '#D8C3AD',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#FFB95F',
+        'dark-primary': '#FFC174',
+        'dark-on-primary': '#472A00',
+        'dark-primary-container': '#F59E0B',
+        'dark-on-primary-container': '#2A1700',
+        'dark-secondary': '#F0BD82',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#62400F',
+        'dark-on-secondary-container': '#FFDDB8',
+        'dark-tertiary': '#8FD5FF',
+        'dark-on-tertiary': '#00344A',
+        'dark-tertiary-container': '#1ABDFF',
+        'dark-on-tertiary-container': '#001E2D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#534434',
+        'dark-on-surface-variant': '#D8C3AD',
+        'dark-outline': '#A08E7A',
+        'dark-outline-variant': '#534434',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#855300',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo -->
+      <a href="#home" class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary rounded-sm">
+        <span class="w-8 h-8 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">speed</span>
+        </span>
+        <span class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Apex Gear</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#home" class="font-body text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="#categories" class="font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Categories</a>
+        <a href="#featured" class="font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Featured</a>
+        <a href="#guides" class="font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Guides</a>
+      </nav>
+
+      <!-- Search Bar + Mobile Menu Button -->
+      <div class="flex items-center gap-gutter-sm flex-1 max-w-sm lg:max-w-xs justify-end">
+        <!-- COMPONENT: searchbar-standard -->
+        <form id="catalogue-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded focus-within:border-light-primary dark:focus-within:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <input id="catalogue-search-input" type="search" aria-label="Search automotive gear" placeholder="Search gear or specs..." class="w-full bg-transparent border-0 py-1.5 pl-gutter-md pr-9 font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:ring-0">
+          <button type="submit" aria-label="Submit search" class="absolute right-1.5 inline-flex items-center justify-center w-7 h-7 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+        </form>
+
+        <button id="mobile-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary cursor-pointer shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low px-gutter-md py-gutter-md" hidden>
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="#home" class="py-1.5 font-body text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Home</a>
+        <a href="#categories" class="py-1.5 font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-lg">Categories</a>
+        <a href="#featured" class="py-1.5 font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-lg">Featured</a>
+        <a href="#guides" class="py-1.5 font-body text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-lg">Guides</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Clean Hero Section -->
+    <section id="home" class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 md:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            Precision Automotive Gear &amp; Accessories
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Engineered upgrades, heat-tested dash cams, and studio-grade detailing kits built for Indian roads—curated with exact hardware specs and transparent ₹ pricing.
+          </p>
+          <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#featured" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded font-body text-label-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary transition-opacity duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_downward</span>
+              <span data-design-text-token="label-lg">Browse Catalogue</span>
+            </a>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">18 curated essentials • Pan-India dispatch</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 grid grid-cols-2 gap-gutter-md border-t lg:border-t-0 lg:border-l border-light-outline-variant dark:border-dark-outline-variant pt-gutter-lg lg:pt-0 lg:pl-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-headline-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="headline-md">18 Mo</span>
+            <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Hardware warranty</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md">100%</span>
+            <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Fitment-verified specs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter Row & Product Catalogue Grid -->
+    <section id="featured" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 md:py-section flex flex-col gap-gutter-xl">
+      <div id="categories" class="flex flex-col gap-gutter-md scroll-mt-20">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-md">
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Product Catalogue</h2>
+          <p id="catalogue-count" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Showing 18 of 18 items</p>
+        </div>
+
+        <!-- 5-Category Filter Row -->
+        <div id="category-filter-row" role="group" aria-label="Filter products by category" class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-category="all" type="button" aria-pressed="true" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded font-body text-label-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container border border-light-primary-container dark:border-dark-primary-container transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">All Gear</span>
+          </button>
+
+          <!-- COMPONENT: chip-filter -->
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="Car Care &amp; Detailing" type="button" aria-pressed="false" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Car Care &amp; Detailing</span>
+          </button>
+
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="Dash Cams &amp; Electronics" type="button" aria-pressed="false" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Dash Cams &amp; Electronics</span>
+          </button>
+
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="Interior Accessories" type="button" aria-pressed="false" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Interior Accessories</span>
+          </button>
+
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="Performance Parts" type="button" aria-pressed="false" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Performance Parts</span>
+          </button>
+
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-category="Wheels &amp; Lighting" type="button" aria-pressed="false" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-lg">Wheels &amp; Lighting</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive 3-Column Product Catalogue Grid (9 Sample Products) -->
+      <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- Product 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Car Care &amp; Detailing" data-title="ApexShield 9H Ceramic Coating Kit" data-price="₹3,499" data-spec="SiO2 9H Hardness • 24-Month UV &amp; Hydrophobic Shield" data-detail="Includes 50ml 9H ceramic bottle, suede applicator block, and 2x edgeless 400GSM microfiber towels. Safe for clear coats and matte wraps." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqr0XRnh7ugXvqj1nzgnH_T1ZsDVF7Sky1WRoUs-wiSmaS-MP_Ljp0kyfQpMf75qKy9-JbJRMETCtCw_vRtUSbAKmrZOTa9qfgzIqpBks1ScWjXrU7HOuC-WZt4JMUWMj56Q40qaaePOIy1P3goo-8-pUrSmfMLcDM_MoGarTKLHUgifUNOsIQLpuM6ZrzxCY9eJzUcCId_b0WZ9RX_JWxL68uMdCblflb40yvT21ziclchCe6gUP-3oM" alt="ApexShield 9H Ceramic Coating Kit bottle and applicator" class="w-full h-full object-cover" data-stitch-original-src="af9f388ad485e05f===../../images/prod_ceramic_kit.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Car Care &amp; Detailing</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ApexShield 9H Ceramic Coating Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">SiO2 9H Hardness • 24-Month UV &amp; Hydrophobic Shield</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹3,499</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Car Care &amp; Detailing" data-title="ProFoam Brass Snow Cannon 1L" data-price="₹2,299" data-spec="1/4&#34; Quick Connect • 1.1mm Brass Orifice • 3000 PSI" data-detail="Machined solid-brass nozzle core with adjustable vertical/horizontal fan spray and wide-mouth 1L HDPE bottle for thick pre-wash dwell foam." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnzPuOnG7S3iWlRDUqkVjY2tqDGnRhr1noTyVlBupyeyA-vD-KT6_jMeKs0POfE2Lw8NM2CjIBR0WQZXeHdziKnfFJWE2vYAEXn4jtLWsCCltzNMsw8fJVKvzkCVo-0vn_R0_kCmBojMBwLY7un85QPk9SXe887uJ6EeUoMYKr5oc0XezmHlHHEjpgk-3d6muk_gVY61Y2sNtiwnmooJBMfHVEYWxnXiBMbfFSBtThghOASUF3oEl0cYA" alt="ProFoam Brass Snow Cannon 1L pressure washer attachment" class="w-full h-full object-cover" data-stitch-original-src="aba213552689e865===../../images/prod_foam_cannon.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Car Care &amp; Detailing</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ProFoam Brass Snow Cannon 1L</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">1/4&#34; Quick Connect • 1.1mm Brass Orifice • 3000 PSI</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹2,299</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Dash Cams &amp; Electronics" data-title="ApexVision 4K Dual Dash Cam" data-price="₹14,999" data-spec="4K Sony STARVIS 2 • 5GHz Wi-Fi • Supercapacitor" data-detail="Dual-channel front 4K + rear 1080p HDR recording with built-in GPS logger, 24h parking mode support, and heat-resistant supercapacitor." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGH9RCdVTKjheFI1DrnTcNShN8d7IPVci5cKxiB_ZJMo41BL_FcUlj0s7JjgbpA-k-9Aho3UkaZQwUanDv6XzhZxze-pmV3lZbb62_XWSrlG_jfHLgaVBSmdYND5P46o-XlTMxrS6blxeyoZx0IeGdqNyQbcaN7ZCAwsWvRRox2oeAq1jzg4Hr9x5u4rhoUFIoNvtXK1TsxtpRVowB5b5SFWKOwJ6PHrZ_KchCokdJ4w8ZZ5gX54NXpA" alt="ApexVision 4K Dual Dash Cam with glass lens" class="w-full h-full object-cover" data-stitch-original-src="17d166be175765b4===../../images/prod_dashcam_4k.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Dash Cams &amp; Electronics</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ApexVision 4K Dual Dash Cam</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">4K Sony STARVIS 2 • 5GHz Wi-Fi • Supercapacitor</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹14,999</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Dash Cams &amp; Electronics" data-title="AirPulse Digital Tyre Inflator" data-price="₹3,899" data-spec="150 PSI Max • Auto-Stop • 6000mAh USB-C Battery" data-detail="Cordless high-torque compressor inflates a standard R16 car tyre from 25 to 35 PSI in under 3 minutes with ±1 PSI digital accuracy." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8W4NJXvBDTlqwb5UoD1pC62pfPd-DSA_oPabdLh2oPxJTwu6YvF_v1Inm5lpyvYlAvdjzsBNJMEieGYhx1gNhNlZJu-SgOr3Omp8itK-hT8xGfULaCtSIJuh7-hdB4nexslX460G-ZxRd8tThVnD4TzDrXrL-Fsc3I1BJXR8KJ56NKeH5N3lOX2EV6YtN3wTV3W4opkCwjRJGDn4_Nip_mtmyeoBq-1mMdsw8_OQ39D6aOkZsFLJjNGTGTA" alt="AirPulse Digital Tyre Inflator with braided hose" class="w-full h-full object-cover" data-stitch-original-src="e8e111a37bd34043===../../images/prod_tire_inflator.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Dash Cams &amp; Electronics</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">AirPulse Digital Tyre Inflator</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">150 PSI Max • Auto-Stop • 6000mAh USB-C Battery</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹3,899</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Interior Accessories" data-title="TrackMat 5D Laser-Fit Floor Mats" data-price="₹4,799" data-spec="Odorless TPE • Raised Spill Lip • OEM Anchor Clips" data-detail="3D laser-scanned cabin coverage with anti-slip backing and raised edges to trap monsoon mud, sand, and spills." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBPU0NcUVGOOh7W22ZYgTNwji82AM4tcAKPCupEwEoElLCn-Id4pnCV-Ma3PX9L92BBd6ne5U12gnDfAxqxGTr84jdp9huLIecI3toXYwOneIrAaI-qVOdycpjBXLQ3IDN5CoFVCOuU9ggXOlc4lUBM2gM8ylqvHklHBf5_c7uttbVkYzGaxyXVFfjGnxRqaPbwAqzk8ZVWBUjFCk5Cd8809O6Pz-byS1Dhu5yX_6p8JmCNXcMcAjGrA" alt="TrackMat 5D Laser-Fit Floor Mats in matte black TPE" class="w-full h-full object-cover" data-stitch-original-src="15fee538650b6702===../../images/prod_floor_mats.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Interior Accessories</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">TrackMat 5D Laser-Fit Floor Mats</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">Odorless TPE • Raised Spill Lip • OEM Anchor Clips</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹4,799</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Interior Accessories" data-title="BilletMag Qi2 Dash Phone Mount" data-price="₹2,699" data-spec="CNC 6061 Aluminum • 15W Qi2 • N52 Magnet Ring" data-detail="Zero-rattle ball-joint mount machined from billet aluminum with 3M VHB base and 15W fast wireless charging." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1z-05LFAYiOYcMYDc7r5-T3lGkokKUIRQkImRxP3_9TrXEKGqzfrF9tN_6mbhhl0My1crb7O9N3d3AaINhmedKbERPlkNMrbNwbOVNeK3WriidGHnXs7v50P-liYKgpMdI1ygt-JXMd5lB8KbyjNFCPCuA-pwBB_xxcuZme5ewzVwWNtlBPwEDuTbjW4PExggLYhplml_cKUQgYETCbNXLzD8FpfbUAMPimXKZE1f2O3gz8FWBKmMaw3G" alt="BilletMag Qi2 Dash Phone Mount in anodized black aluminum" class="w-full h-full object-cover" data-stitch-original-src="e4d9aa233e295b52===../../images/prod_magsafe_mount.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Interior Accessories</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">BilletMag Qi2 Dash Phone Mount</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">CNC 6061 Aluminum • 15W Qi2 • N52 Magnet Ring</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹2,699</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Performance Parts" data-title="VelocityFlow Carbon Cold Air Intake" data-price="₹18,499" data-spec="Dry Cone Filter • +9 WHP Dyno Gain • 76mm Mandrel" data-detail="Autoclave carbon fiber heat-shield airbox paired with a washable dry-media cone filter for sharper throttle response." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqOooVWF0rT01ECRmGJGyLI8vJRKMc_E0EBMDbTBbu3TIUEHBhJmYZnWa-eaDlNuNz6Z4CaJ5J0LoOI3RhMGs06Ej1vC4uVo9C9TuA0uqEf8RP1XFFPpShIyLLTKeg0v6vOSSfJXqVWPLl7xZn9m4fEvix1AwKgThSNJ_y34QXtqlV1m9tW1qQ_AvzDMYKfQlEJy6T1Om9Mz8iSxT33aSFK_6ntRPon_tl_VfI7cjzyBk_1oEZE-YL" alt="VelocityFlow Carbon Cold Air Intake kit" class="w-full h-full object-cover" data-stitch-original-src="d2a609f06bdc22a8===../../images/prod_air_intake.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Performance Parts</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">VelocityFlow Carbon Cold Air Intake</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">Dry Cone Filter • +9 WHP Dyno Gain • 76mm Mandrel</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹18,499</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Performance Parts" data-title="TrackBite Ceramic Street Brake Pads" data-price="₹6,499" data-spec="0.48μ Friction • 650°C Fade Limit • Low-Dust" data-detail="Chamfered carbon-ceramic compound engineered for spirited highway braking with minimal rotor wear and quiet daily stops." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrALE6v0gFo9Vmg_D3lyB5FCl_EAMKClO2oUj_VFM5CaR3UcTB0LMlBx0CjWQBk0QJexwL-EljIAB6V9mEYWDYcIb3HfgKfdoBmnLzfkxf94G6B7NnFJlrNPytBcpWCJxaPUaebAwhqezHv2dYWeJ5w7HzvEO6lUQi4EgCRX8p-pM4c80uoJTofd3yjOgAphUCCKxQQjzZo4mwtzOW2rB1Z4PbyCo2aTPF_qQDaQGZ4VFGEh-GG7E0Pslw" alt="TrackBite Ceramic Street Brake Pads set" class="w-full h-full object-cover" data-stitch-original-src="4a1c4d4e2e0b901e===../../images/prod_brake_pads.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Performance Parts</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">TrackBite Ceramic Street Brake Pads</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">0.48μ Friction • 650°C Fade Limit • Low-Dust</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹6,499</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 9 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Wheels &amp; Lighting" data-title="LumenPro 120W Bi-LED Headlight Kit" data-price="₹7,999" data-spec="6000K Crisp White • Dual Copper Pipe • CANBUS Ready" data-detail="Plug-and-play H4/H7 projector-tuned LED pair with sharp cutoff line to eliminate oncoming glare while boosting highway reach." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHtbiz1zLRBar97CmBel4j2Oby8BRWrpzdkoL_LE6QP_DpcxHb1dpKCx20mfDZlCXPJ8UquFHxcITzV2ebh_hiKNBtCVefo2mfRN7t_yFIQzrbfL-RZ5UHdzZ6Ng_RoB0M59Y0kElWObNyL1D_Q8xFw-9_se7KwikK6tKaOc_Nqv-n9NzXdeoN_SC_HXlwL6h79kVRDD2Nb3FT6gkSw6kSmYG_ZslxOgz_TFX7wbr9bijN2yRc7zTOQFiFGg" alt="LumenPro 120W Bi-LED Headlight Kit bulbs" class="w-full h-full object-cover" data-stitch-original-src="a386ff96a176ce92===../../images/prod_led_headlight.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Wheels &amp; Lighting</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">LumenPro 120W Bi-LED Headlight Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">6000K Crisp White • Dual Copper Pipe • CANBUS Ready</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹7,999</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 10 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Car Care &amp; Detailing" data-title="Plush Microfiber Drying &amp; Detailing Kit" data-price="₹1,299" data-spec="800 GSM edgeless towels, swirl-free finish" data-detail="Three-pack ultra-plush 800 GSM Korean microfiber towels with ultrasonic edgeless cut to absorb water cleanly without marring soft clear coats." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCklMBTeT6wknUwppV8-Qhau7SSFXE7FRrLofrWTVnrYK4BTiHPZ8UJ_9WsmBeON9KzYNyTJOtoFLyurRl22dFQhIDtQKRKvPIdhV96DHy9EYnAKec5pPLoEhilRLQCI-449jopSJfMdi2yyiEHAX_Kc3Afow_p7OGsE6A29XfSVF55YCY6cGD3fm10AUIPeDpZJVqGCTPm6wq4n7NUPbni4OYbJ5zZkwQlh5VuaQVkU_S4CmVQJOl_o1jddpE" alt="Plush Microfiber Drying and Detailing Kit towels" class="w-full h-full object-cover" data-stitch-original-src="00c29fa147ba2515===../../images/prod_microfiber_kit.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Car Care &amp; Detailing</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Plush Microfiber Drying &amp; Detailing Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">800 GSM edgeless towels, swirl-free finish</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹1,299</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 11 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Dash Cams &amp; Electronics" data-title="ApexScan Bluetooth OBD2 Engine Diagnostic Scanner" data-price="₹1,899" data-spec="reads fault codes, live engine RPM &amp; temp data via app" data-detail="Plugs into your car&#39;s 16-pin OBD2 port to read and clear check-engine DTCs, monitor coolant temp, and log real-time telemetry on iOS and Android." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrALtmElQNPPrKcNICsAm9_Lo-5kqYZnaqQ-0ay45nX-IMfsrvJPSX0zmG1pwMoi3bXMDXj6jUf3RADOXdoEDLerA8qzGtV9UuWqHxsA7CPDDqUIpSC-VwmekwkDw_eAGDzpX7SHCkDgX9GxyNiHtIHhps5870fP6l7hawJ9k7dvBw28GG3hufad8YrbWK9Iaw6hDPtTE-34V7Nny_14vSsPtMYepOanUhnfTUpqXEFA9jW12lbdgOwOiLZx" alt="ApexScan Bluetooth OBD2 Engine Diagnostic Scanner dongle" class="w-full h-full object-cover" data-stitch-original-src="73dfcf11e3cc8217===../../images/prod_obd2_scanner.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Dash Cams &amp; Electronics</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ApexScan Bluetooth OBD2 Engine Diagnostic Scanner</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">reads fault codes, live engine RPM &amp; temp data via app</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹1,899</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 12 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Interior Accessories" data-title="ApexGlow App-Controlled Ambient Interior Lighting Kit" data-price="₹2,499" data-spec="64-color RGB fibre optic strips, music sync" data-detail="Concealed 5-in-1 acrylic fibre optic cabin strips powered via 12V fuse tap or USB-C with Bluetooth app dimming and beat-reactive mode." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUupNHxdQ5f6RTKNZwZ9RU0tzFBbmCwS5-ZaXIHB1DkueqsmRNA6b-Uxc8_aN2lQa5VqOpzzGkt5OY05mltAIUTI8CxbaN9pW0Q4kL9RMqzTkM0rOD4klO26RYiKEUj8Y0sohGi4lDMjxHWQNkTeOWDT42Tt_mXNyxYl4F5_LMylHuB-ijlwEd6QW6i-nJPkXaSb81T55mSN5yxEeBT8a9cxjzx7lzZRwAmjs7i9swxVR2vJ5nrG1pA_WclGY" alt="ApexGlow App-Controlled Ambient Interior Lighting Kit strips" class="w-full h-full object-cover" data-stitch-original-src="22cfd66ba993f01a===../../images/prod_ambient_lights.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Interior Accessories</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ApexGlow App-Controlled Ambient Interior Lighting Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">64-color RGB fibre optic strips, music sync</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹2,499</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 13 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Performance Parts" data-title="AeroFlex Silicone Radiator Hose Kit" data-price="₹4,499" data-spec="4-ply reinforced heat-resistant engine bay cooling hoses" data-detail="Burst-tested to 220°C and 6 bar pressure with polyester-reinforced 4-ply silicone walls and stainless T-bolt clamps." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8isxtO1Kbl5rr8KT4NBbaHdCVIMkRcWlcCjs0I-QYIpBl1K7P4js73CJvDs1nYz58okAeR4PODolwrkjOyHp38icvI8viMUa45YvNpGgpS9fXhhK1Mq_FdcaF_BnfUF9Jbn5itF5lr4adQZFPtvbfpxAZY9ov_BPFdJUFonX-JxGQPqdIJ7VJZSfCPCStMHQvDyheQiDHsw9x6DLowAjTVuMvCglYxRbhhXUpeV8gpvoRLiDk7Cp8m2ZwlA" alt="AeroFlex Silicone Radiator Hose Kit with clamps" class="w-full h-full object-cover" data-stitch-original-src="745456cb8ad3a368===../../images/prod_radiator_hose.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Performance Parts</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">AeroFlex Silicone Radiator Hose Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">4-ply reinforced heat-resistant engine bay cooling hoses</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹4,499</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 14 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Performance Parts" data-title="ApexTrap Aluminium Oil Catch Can" data-price="₹3,299" data-spec="billet CNC separator, keeps intake valves clean" data-detail="Baffled 300ml 6061-T6 billet aluminum PCV separator with stainless mesh filter, dipstick, and AN10 fittings to trap blow-by oil mist." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8y_XSIUfuc5g5FZJHb8YYeRQPNVSngjBLJQHZpXAPim5LIJP3KYWlpSgs6_hOXYTND9KkCITakt4pNnZUyz4fTUiwW9WbL29-Q_nOtrdkS3eY2bkE6VVotK30NqeqttBjTPg5Yyx6LsFpXxH_QH_HudezvMow8BOLxfZBUdYTyzO0KAFUAW1GyOc-vAseq7FcEdF4Ej3RZJ1pK9iGhxPYUfqEWtJVBpYUv6ECFsrTXykTBdG0-eHuuM94xQ" alt="ApexTrap Aluminium Oil Catch Can with AN fittings" class="w-full h-full object-cover" data-stitch-original-src="c98eed5ed6702214===../../images/prod_oil_catch_can.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Performance Parts</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ApexTrap Aluminium Oil Catch Can</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">billet CNC separator, keeps intake valves clean</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹3,299</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 15 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Performance Parts" data-title="RigidBar Front Strut Tower Brace" data-price="₹5,999" data-spec="under-hood chassis stiffener for sharper cornering" data-detail="One-piece twin-tube extruded aluminum strut bar with steel mounting plates to reduce front-end flex during hard cornering." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6bTc9hicFBVvkSPnIR1aBY-SMW7ZsfAuLZx4jN6FO29jXX6Jbeopgy1thRz-XuhgQH1ErwfAoEoHqaMVnRfpfHUUm5qUQxsfJnzyG0_b2csuu3aEIOMVT4uuuNbOmDuyIjV6bkmyEJHtKFZ0ptvcla23E8WYpvO_7IxR5WRCNXz3GiR1XiHQNbcEMZKcx5QO-tGUFS25wfxYMHyST1N9GB-LBbbk2nEUQXV-lTKISK32uIBGtBN18ovc" alt="RigidBar Front Strut Tower Brace chassis bar" class="w-full h-full object-cover" data-stitch-original-src="3c540015491158bf===../../images/prod_strut_brace.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Performance Parts</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">RigidBar Front Strut Tower Brace</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">under-hood chassis stiffener for sharper cornering</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹5,999</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 16 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Wheels &amp; Lighting" data-title="ForgedLine 18-Inch Alloy Wheel Set" data-price="₹48,999" data-spec="lightweight flow-formed matte bronze rims" data-detail="Set of 4 flow-formed 18x8J alloy wheels (5x114.3 / 5x112 PCD, ET38) engineered for lower unsprung mass and big-brake clearance." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-F10IyOfEe39UTHV0WcjVVLFfbX_S2WsgnNS9ZpCWPt_Y6oIhBaxuxry7gcn4DU445iDj3JlneUKcSZG3lfWHWHYzsmteaEXIAXUE4hSgH-hAVwtlvwE2IKS--otez3pgmlNqyeuaoy-InVKRTNK41U9IEAwoq4cHZLx6BbS2FFtHyUWv22uu3hZoZSrDW_6GV4rExxMtOjmnKT2pBLcvkKwYzjg2hb53uesJkufgW-kfxFn08ZbUQEs" alt="ForgedLine 18-Inch Alloy Wheel Set in matte bronze" class="w-full h-full object-cover" data-stitch-original-src="bda911f3cddae274===../../images/prod_alloy_wheels.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Wheels &amp; Lighting</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">ForgedLine 18-Inch Alloy Wheel Set</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">lightweight flow-formed matte bronze rims</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹48,999</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 17 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Wheels &amp; Lighting" data-title="GripLock Forged Alloy Lug Nut Kit" data-price="₹2,199" data-spec="anodized steel anti-theft wheel fasteners" data-detail="20-piece cold-forged chromoly M12x1.5 / M12x1.25 closed-end lug nuts with 60° conical seat and unique spline security key." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDh-Ov7KUS0YdzBd9aPLkzmSQIwO_p_Wk19NQUw_wygpDM_LA03pBfbZn8p-Q73cObH8maZkU5OXJnZmyQ8Zzg0Zdj9cZb7ZqQPGjLngUy6C16E2s789gJRJEOeJtB48iDGNneiW7Z3Ll_gZ_o5FCM5ylyfjIcwSD4sCzIpvJCCLL5UROEBcXihInjyHvFWPnzVMVVLWhc_VD1jYRd4ozkT2vACOmlfEDWqQKFfXJ6-fgClvuUndQ" alt="GripLock Forged Alloy Lug Nut Kit with spline key" class="w-full h-full object-cover" data-stitch-original-src="0f57a1edc0512314===../../images/prod_lug_nuts.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Wheels &amp; Lighting</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">GripLock Forged Alloy Lug Nut Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">anodized steel anti-theft wheel fasteners</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹2,199</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Product 18 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Wheels &amp; Lighting" data-title="TyreGuard Wireless TPMS Sensor Kit" data-price="₹3,999" data-spec="real-time tyre pressure &amp; temperature monitor" data-detail="Solar-charged dash receiver with 4 IP67 external valve sensors that alert instantly on slow leaks, high temp, or pressure drops." class="product-card flex flex-col h-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+          <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmvKWc8FwxMhBY29dXAuR-pF--jP4ijDQEXLdNy6P8R_qL2xDeOI5Fw7SwJkKksWgXfhRzfVO6zVbkAwZrqcgn9Cu6EUATeX1s-lCNWhOrgV8jvwmUlxrgpAu6bd-rUEiahjsD257DUdxaAzxemqQSyPETL5M9YMbcQYSf1CiboiozgyS4p2iF3GflUIsBF-LUqsWU8NeW6LhXuJM_FLO-GyK9qghWz0j8PtsYuKySHx-SrVOb3Q" alt="TyreGuard Wireless TPMS Sensor Kit display and sensors" class="w-full h-full object-cover" data-stitch-original-src="0f0c50f5f3c88b6f===../../images/prod_tpms_kit.jpg">
+          </div>
+          <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Wheels &amp; Lighting</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">TyreGuard Wireless TPMS Sensor Kit</h3>
+            </header>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="mono-sm">real-time tyre pressure &amp; temperature monitor</p>
+            <footer class="mt-auto pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">₹3,999</span>
+              <button type="button" class="view-details-btn inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">View Details</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="empty-catalogue-state" class="p-gutter-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md text-center flex flex-col items-center gap-gutter-md" hidden>
+        <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">No matching gear found</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Try clearing your search query or switching back to All Gear.</p>
+        <button id="reset-filters-btn" type="button" class="inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container cursor-pointer">
+          <span data-design-text-token="label-lg">Reset Filters</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Buying Guides & FAQs Section (3 Expandable FAQ Questions) -->
+    <section id="guides" class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 md:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">Buying Guides &amp; FAQs</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Technical answers on heat resilience, fitment compatibility, and legal road upgrades before you order.
+          </p>
+        </div>
+
+        <div class="lg:col-span-8">
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details class="group bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md open:border-light-primary dark:open:border-dark-primary transition-colors duration-state-change ease-state-change" open>
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <h3 class="font-body text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Why do supercapacitor dash cams matter for Indian summers?</h3>
+                <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-0 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p class="pt-gutter-md font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Parked cabins in India routinely exceed 65°C, which causes lithium-ion dash cam batteries to swell or fail. Supercapacitors operate safely up to 75°C while reliably saving the final video clip on ignition off.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md open:border-light-primary dark:open:border-dark-primary transition-colors duration-state-change ease-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <h3 class="font-body text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Are 9H ceramic coatings better than traditional carnauba wax?</h3>
+                <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-0 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p class="pt-gutter-md font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Yes. SiO2 ceramic coatings chemically bond to clear coat for 18–24 months of UV, bird-dropping, and monsoon water-spot protection, whereas carnauba wax typically washes off within 4–8 weeks.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md open:border-light-primary dark:open:border-dark-primary transition-colors duration-state-change ease-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <h3 class="font-body text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Will plug-and-play LED headlight bulbs void my vehicle warranty?</h3>
+                <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-0 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p class="pt-gutter-md font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  CANBUS-ready plug-and-play LED kits use OEM factory couplers with zero wire splicing or relay cutting, preserving electrical warranties and allowing instant reversal to stock halogens.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md open:border-light-primary dark:open:border-dark-primary transition-colors duration-state-change ease-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <h3 class="font-body text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">How does a Bluetooth OBD2 scanner check my car&#39;s engine health?</h3>
+                <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-0 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p class="pt-gutter-md font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  It plugs into the 16-pin diagnostic port under your dashboard and streams live ECU data—such as coolant temperature, RPM, battery voltage, and stored fault codes—straight to your phone so you can spot issues before a workshop visit.
+                </p>
+              </div>
+            </details>
+
+            <details class="group bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md open:border-light-primary dark:open:border-dark-primary transition-colors duration-state-change ease-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <h3 class="font-body text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">How do I choose the right alloy wheel size without rubbing or speedometer error?</h3>
+                <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-0 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <p class="pt-gutter-md font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Match your car&#39;s factory PCD bolt pattern and center bore, stay within +1 or +2 inches of stock rim diameter, and pair with a lower-profile tyre so overall rolling diameter stays within 2% of OEM spec.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Structured Footer -->
+  <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <!-- Brand & Contact Email -->
+      <div class="md:col-span-4 flex flex-col gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-sm">
+          <span class="w-7 h-7 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">speed</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Apex Gear</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          Precision automotive accessories, dash cams, and performance hardware for enthusiasts and daily drivers across India.
+        </p>
+        <a href="mailto:support@apexgear.in" class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="mono-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span>support@apexgear.in</span>
+        </a>
+      </div>
+
+      <!-- Category Links -->
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Categories</h3>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="#featured" data-footer-cat="Car Care &amp; Detailing" class="footer-cat-link font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="body-md">Car Care &amp; Detailing</a></li>
+          <li><a href="#featured" data-footer-cat="Dash Cams &amp; Electronics" class="footer-cat-link font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="body-md">Dash Cams &amp; Electronics</a></li>
+          <li><a href="#featured" data-footer-cat="Interior Accessories" class="footer-cat-link font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="body-md">Interior Accessories</a></li>
+          <li><a href="#featured" data-footer-cat="Performance Parts" class="footer-cat-link font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="body-md">Performance Parts</a></li>
+          <li><a href="#featured" data-footer-cat="Wheels &amp; Lighting" class="footer-cat-link font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="body-md">Wheels &amp; Lighting</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter Signup -->
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Pit Lane Dispatch</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+          Get restock alerts on 4K dash cams, dyno-tested intakes, and seasonal detailing kits.
+        </p>
+        <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm pt-gutter-xs">
+          <input id="newsletter-email" type="email" required aria-label="Email address for newsletter" placeholder="driver@domain.in" class="flex-1 px-gutter-md py-2 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-0">
+          <button type="submit" class="inline-flex items-center justify-center px-gutter-md py-2 rounded font-body text-label-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container hover:opacity-90 transition-opacity duration-state-change cursor-pointer shrink-0">
+            <span data-design-text-token="label-lg">Subscribe</span>
+          </button>
+        </form>
+        <p id="newsletter-status" class="font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm" hidden>Subscribed to Pit Lane Dispatch.</p>
+      </div>
+    </div>
+
+    <div class="border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">© 2026 Apex Gear India. All rights reserved.</span>
+        <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">GST Invoice Available • Pan-India Shipping</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-surface/80 dark:bg-dark-surface/80" hidden>
+    <div class="w-full max-w-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-md overflow-hidden">
+      <div class="relative aspect-[16/10] bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <img id="modal-image" src alt class="w-full h-full object-cover">
+        <button id="modal-close-btn" type="button" aria-label="Close product details" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="modal-category" class="self-start px-2 py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high font-mono text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm"></span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md"></h3>
+        </div>
+        <p id="modal-spec" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm"></p>
+        <p id="modal-detail" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-md"></p>
+        <div class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+          <span id="modal-price" class="font-mono text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="headline-md"></span>
+          <button id="modal-done-btn" type="button" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded font-body text-label-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container hover:opacity-90 cursor-pointer">
+            <span data-design-text-token="label-lg">Close Preview</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const chips = Array.from(document.querySelectorAll('.category-chip'));
+      const cards = Array.from(document.querySelectorAll('.product-card'));
+      const searchInput = document.getElementById('catalogue-search-input');
+      const searchForm = document.getElementById('catalogue-search-form');
+      const countEl = document.getElementById('catalogue-count');
+      const emptyEl = document.getElementById('empty-catalogue-state');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      const mobileToggle = document.getElementById('mobile-nav-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+
+      let activeCategory = 'all';
+      let searchQuery = '';
+
+      const activeClasses = [
+        'bg-light-primary-container', 'dark:bg-dark-primary-container',
+        'text-light-on-primary-container', 'dark:text-dark-on-primary-container',
+        'border-light-primary-container', 'dark:border-dark-primary-container'
+      ];
+      const inactiveClasses = [
+        'bg-light-surface-container', 'dark:bg-dark-surface-container',
+        'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant',
+        'border-light-outline-variant', 'dark:border-dark-outline-variant'
+      ];
+
+      function updateChipStyles() {
+        chips.forEach((chip) => {
+          const isSelected = chip.dataset.category === activeCategory;
+          chip.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          activeClasses.forEach((cls) => chip.classList.toggle(cls, isSelected));
+          inactiveClasses.forEach((cls) => chip.classList.toggle(cls, !isSelected));
+        });
+      }
+
+      function filterProducts() {
+        const q = searchQuery.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const cat = card.dataset.category || '';
+          const title = (card.dataset.title || '').toLowerCase();
+          const spec = (card.dataset.spec || '').toLowerCase();
+          const matchesCat = activeCategory === 'all' || cat === activeCategory;
+          const matchesQuery = !q || title.includes(q) || spec.includes(q) || cat.toLowerCase().includes(q);
+          const show = matchesCat && matchesQuery;
+          card.hidden = !show;
+          if (show) visibleCount += 1;
+        });
+
+        countEl.textContent = 'Showing ' + visibleCount + ' of ' + cards.length + ' items';
+        emptyEl.hidden = visibleCount > 0;
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeCategory = chip.dataset.category || 'all';
+          updateChipStyles();
+          filterProducts();
+        });
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        filterProducts();
+      });
+
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const featured = document.getElementById('featured');
+        if (featured) featured.scrollIntoView({ behavior: 'smooth' });
+      });
+
+      resetBtn.addEventListener('click', () => {
+        activeCategory = 'all';
+        searchQuery = '';
+        searchInput.value = '';
+        updateChipStyles();
+        filterProducts();
+      });
+
+      document.querySelectorAll('.footer-cat-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          activeCategory = link.dataset.footerCat || 'all';
+          updateChipStyles();
+          filterProducts();
+        });
+      });
+
+      mobileToggle.addEventListener('click', () => {
+        const isHidden = mobileDrawer.hidden;
+        mobileDrawer.hidden = !isHidden;
+        mobileToggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      });
+
+      // Product Details Modal
+      const modal = document.getElementById('product-modal');
+      const modalImg = document.getElementById('modal-image');
+      const modalCat = document.getElementById('modal-category');
+      const modalTitle = document.getElementById('modal-title');
+      const modalSpec = document.getElementById('modal-spec');
+      const modalDetail = document.getElementById('modal-detail');
+      const modalPrice = document.getElementById('modal-price');
+      const modalCloseBtn = document.getElementById('modal-close-btn');
+      const modalDoneBtn = document.getElementById('modal-done-btn');
+
+      document.querySelectorAll('.view-details-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.product-card');
+          if (!card) return;
+          const img = card.querySelector('img');
+          modalImg.src = img ? img.getAttribute('src') : '';
+          modalImg.alt = img ? img.getAttribute('alt') : '';
+          modalCat.textContent = card.dataset.category || '';
+          modalTitle.textContent = card.dataset.title || '';
+          modalSpec.textContent = card.dataset.spec || '';
+          modalDetail.textContent = card.dataset.detail || '';
+          modalPrice.textContent = card.dataset.price || '';
+          modal.hidden = false;
+        });
+      });
+
+      function closeModal() {
+        modal.hidden = true;
+      }
+      modalCloseBtn.addEventListener('click', closeModal);
+      modalDoneBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      // Newsletter signup
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterStatus = document.getElementById('newsletter-status');
+      newsletterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        newsletterStatus.hidden = false;
+        newsletterForm.reset();
+      });
+    })();
+  </script>
+
+
+
+</body></html>

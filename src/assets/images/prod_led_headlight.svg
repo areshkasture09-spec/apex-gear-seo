@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="LumenPro 120W Bi-LED Headlight Kit — Wheels &amp; Lighting">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#272622"/>
+      <stop offset="65%" stop-color="#161613"/>
+      <stop offset="100%" stop-color="#0d0d0b"/>
+    </radialGradient>
+    <radialGradient id="beamWhite" cx="76%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#e8f5ff" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#8fd5ff" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#8fd5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d1c19"/>
+      <stop offset="100%" stop-color="#0c0c0a"/>
+    </linearGradient>
+    <linearGradient id="anodized" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e4b45"/>
+      <stop offset="35%" stop-color="#252421"/>
+      <stop offset="70%" stop-color="#171614"/>
+      <stop offset="100%" stop-color="#5c574e"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f3a656"/>
+      <stop offset="50%" stop-color="#b8651b"/>
+      <stop offset="100%" stop-color="#7c3e0b"/>
+    </linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4d4cf"/>
+      <stop offset="50%" stop-color="#6e6d68"/>
+      <stop offset="100%" stop-color="#b6b5ae"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="ledGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#beamWhite)"/>
+  <rect y="340" width="800" height="160" fill="url(#floor)"/>
+  <line x1="0" y1="340" x2="800" y2="340" stroke="#423b31" stroke-width="1" opacity="0.6"/>
+
+  <!-- Shadows -->
+  <ellipse cx="290" cy="368" rx="74" ry="18" fill="#000" opacity="0.7" filter="url(#shadow)"/>
+  <ellipse cx="520" cy="368" rx="74" ry="18" fill="#000" opacity="0.7" filter="url(#shadow)"/>
+
+  <!-- Left Upright Bi-LED Bulb -->
+  <g transform="translate(242,88)">
+    <!-- Fan Heatsink Base -->
+    <rect x="0" y="182" width="96" height="84" rx="8" fill="url(#anodized)" stroke="#5c554a" stroke-width="1.5"/>
+    <g stroke="#0e0d0b" stroke-width="3">
+      <line x1="12" y1="186" x2="12" y2="262"/>
+      <line x1="26" y1="186" x2="26" y2="262"/>
+      <line x1="40" y1="186" x2="40" y2="262"/>
+      <line x1="56" y1="186" x2="56" y2="262"/>
+      <line x1="70" y1="186" x2="70" y2="262"/>
+      <line x1="84" y1="186" x2="84" y2="262"/>
+    </g>
+    <!-- Lock Collar -->
+    <rect x="6" y="156" width="84" height="22" rx="3" fill="url(#collar)"/>
+    <rect x="18" y="142" width="60" height="14" rx="2" fill="#2c2b27" stroke="#6c6558"/>
+    <!-- Twin Copper Cooling Pipes -->
+    <rect x="30" y="22" width="12" height="122" rx="4" fill="url(#copper)"/>
+    <rect x="54" y="22" width="12" height="122" rx="4" fill="url(#copper)"/>
+    <!-- Tip Cap -->
+    <path d="M 28 22 C 28 8 68 8 68 22 L 68 30 L 28 30 Z" fill="url(#collar)"/>
+    <!-- Dual LED Chip -->
+    <rect x="34" y="54" width="28" height="40" rx="3" fill="#242320" stroke="#7c756a"/>
+    <rect x="39" y="60" width="18" height="11" rx="2" fill="#f0f9ff" filter="url(#ledGlow)"/>
+    <rect x="39" y="77" width="18" height="11" rx="2" fill="#f0f9ff" filter="url(#ledGlow)"/>
+    <!-- Amber O-Ring -->
+    <rect x="16" y="176" width="64" height="5" rx="2.5" fill="#f59e0b"/>
+  </g>
+
+  <!-- Right Angled Bi-LED Bulb + CANBUS Driver -->
+  <g transform="translate(468,128)">
+    <!-- Braided Cable to Driver -->
+    <path d="M 60 220 C 120 220 135 206 168 188" fill="none" stroke="#302f2b" stroke-width="8" stroke-linecap="round"/>
+    <!-- CANBUS Box -->
+    <rect x="148" y="152" width="66" height="48" rx="5" fill="#23221f" stroke="#5d5345" stroke-width="1.5"/>
+    <rect x="160" y="164" width="42" height="6" rx="1" fill="#f59e0b" opacity="0.85"/>
+    <line x1="160" y1="180" x2="196" y2="180" stroke="#9b8d7a" stroke-width="2" opacity="0.5"/>
+    <!-- Bulb Base -->
+    <rect x="4" y="142" width="96" height="84" rx="8" fill="url(#anodized)" stroke="#5c554a" stroke-width="1.5"/>
+    <g stroke="#0e0d0b" stroke-width="3">
+      <line x1="16" y1="146" x2="16" y2="222"/>
+      <line x1="30" y1="146" x2="30" y2="222"/>
+      <line x1="44" y1="146" x2="44" y2="222"/>
+      <line x1="60" y1="146" x2="60" y2="222"/>
+      <line x1="74" y1="146" x2="74" y2="222"/>
+      <line x1="88" y1="146" x2="88" y2="222"/>
+    </g>
+    <rect x="10" y="116" width="84" height="22" rx="3" fill="url(#collar)"/>
+    <rect x="22" y="102" width="60" height="14" rx="2" fill="#2c2b27" stroke="#6c6558"/>
+    <rect x="34" y="-8" width="12" height="112" rx="4" fill="url(#copper)"/>
+    <rect x="58" y="-8" width="12" height="112" rx="4" fill="url(#copper)"/>
+    <path d="M 32 -8 C 32 -22 72 -22 72 -8 L 72 2 L 32 2 Z" fill="url(#collar)"/>
+    <rect x="38" y="24" width="28" height="40" rx="3" fill="#242320" stroke="#7c756a"/>
+    <rect x="43" y="30" width="18" height="11" rx="2" fill="#f0f9ff" filter="url(#ledGlow)"/>
+    <rect x="43" y="47" width="18" height="11" rx="2" fill="#f0f9ff" filter="url(#ledGlow)"/>
+    <rect x="20" y="136" width="64" height="5" rx="2.5" fill="#f59e0b"/>
+  </g>
+
+  <text x="56" y="446" fill="#d8c3ad" font-family="monospace" font-size="13" letter-spacing="2" opacity="0.72">6000K BI-LED · 120W CANBUS</text>
+</svg>

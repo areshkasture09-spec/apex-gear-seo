@@ -1,0 +1,6 @@
+{
+  "name": "Apex Gear",
+  "description": "Precision automotive gear, dash cams, detailing kits, and performance accessories catalogue for Indian roads with exact hardware specs and transparent pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

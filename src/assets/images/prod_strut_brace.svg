@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="RigidBar Front Strut Tower Brace — Performance Parts">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0%" stop-color="#272622"/>
+      <stop offset="65%" stop-color="#161613"/>
+      <stop offset="100%" stop-color="#0d0d0b"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1d1a"/>
+      <stop offset="100%" stop-color="#0c0c0a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5e2de"/>
+      <stop offset="30%" stop-color="#9e9b95"/>
+      <stop offset="70%" stop-color="#47443f"/>
+      <stop offset="100%" stop-color="#8c877f"/>
+    </linearGradient>
+    <linearGradient id="mount" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d98a1c"/>
+      <stop offset="55%" stop-color="#9e5f0d"/>
+      <stop offset="100%" stop-color="#5d3808"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#amberGlow)"/>
+  <rect y="338" width="800" height="162" fill="url(#floor)"/>
+  <line x1="0" y1="338" x2="800" y2="338" stroke="#423b31" stroke-width="1" opacity="0.6"/>
+
+  <!-- Soft Shadow -->
+  <ellipse cx="400" cy="360" rx="310" ry="20" fill="#000" opacity="0.72" filter="url(#shadow)"/>
+
+  <!-- Strut Tower Brace Assembly -->
+  <g transform="translate(0,18)">
+    <!-- Left Strut Tower Ring Plate -->
+    <ellipse cx="140" cy="248" rx="68" ry="44" fill="url(#mount)" stroke="#ffc174" stroke-width="2"/>
+    <ellipse cx="140" cy="248" rx="34" ry="22" fill="#131311" stroke="#473419" stroke-width="2"/>
+    <!-- Bolt Holes -->
+    <circle cx="96" cy="238" r="5" fill="#131311"/>
+    <circle cx="136" cy="215" r="5" fill="#131311"/>
+    <circle cx="144" cy="281" r="5" fill="#131311"/>
+
+    <!-- Right Strut Tower Ring Plate -->
+    <ellipse cx="660" cy="248" rx="68" ry="44" fill="url(#mount)" stroke="#ffc174" stroke-width="2"/>
+    <ellipse cx="660" cy="248" rx="34" ry="22" fill="#131311" stroke="#473419" stroke-width="2"/>
+    <circle cx="704" cy="238" r="5" fill="#131311"/>
+    <circle cx="664" cy="215" r="5" fill="#131311"/>
+    <circle cx="656" cy="281" r="5" fill="#131311"/>
+
+    <!-- Extruded Twin-Tube Aluminum Cross Bar -->
+    <path d="M 164 226 L 236 184 L 564 184 L 636 226 L 622 254 L 558 220 L 242 220 L 178 254 Z" fill="url(#bar)" stroke="#d4d1cb" stroke-width="1"/>
+    <!-- Twin-Tube Center Groove -->
+    <line x1="242" y1="202" x2="558" y2="202" stroke="#2c2b27" stroke-width="4"/>
+
+    <!-- Center Machined Collar Badge -->
+    <rect x="358" y="182" width="84" height="40" rx="4" fill="#1f1e1b" stroke="#f59e0b" stroke-width="1.8"/>
+    <line x1="376" y1="202" x2="424" y2="202" stroke="#ffc174" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Pivot Bolts -->
+    <circle cx="178" cy="238" r="8" fill="#d4d4d0" stroke="#3c3a35" stroke-width="2"/>
+    <circle cx="622" cy="238" r="8" fill="#d4d4d0" stroke="#3c3a35" stroke-width="2"/>
+  </g>
+
+  <text x="56" y="446" fill="#d8c3ad" font-family="monospace" font-size="13" letter-spacing="2" opacity="0.72">TWIN-TUBE EXTRUDED ALUMINIUM</text>
+</svg>
